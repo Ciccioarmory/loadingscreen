@@ -4,12 +4,6 @@
     "music_start_index": 0,
     "music_links": [
         {
-            "img": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/images/artistpics/EllaLangley.jpg",
-            "url": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/music/Ella%20Langley%20-%20Choosin'%20Texas.mp3",
-            "author": "Ella Langley",
-            "song_name": "Choosin' Texas"
-        },
-        {
             "img": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/images/artistpics/jamiemiller.jpg",
             "url": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/music/Jamie%20Miller%20-%20Babydoll%20feat.%20Antonio%20Cipriano.mp3",
             "author": "Jamie Miller ft. Antonio Cipriano",
@@ -26,6 +20,30 @@
             "url": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/music/Tame%20Impala%20-%20Loser.mp3",
             "author": "Tame Impala",
             "song_name": "Loser"
+        },
+        {
+            "img": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/images/artistpics/claralasan.jpg",
+            "url": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/music/Clara%20La%20San%20-%20News.mp3",
+            "author": "Clara La San",
+            "song_name": "News"
+        },
+        {
+            "img": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/images/artistpics/jidoffset.jpg",
+            "url": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/music/Offset%20%26%20JID%20-%20Bodies.mp3",
+            "author": "Offset & JID",
+            "song_name": "Bodies"
+        },
+        {
+            "img": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/images/artistpics/tpain.jpg",
+            "url": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/music/T-Pain%20-%20I'm%20N%20Luv%20(Wit%20A%20Stripper)%20ft.%20Mike%20Jones.mp3",
+            "author": "T-Pain ft. Mike Jones",
+            "song_name": "I'm N Luv (Wit A Stripper)"
+        },
+        {
+            "img": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/images/artistpics/travisscott.jpg",
+            "url": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/music/Travis%20Scott%20-%20Burn%20This%20Shit%20Down.mp3",
+            "author": "Travis Scott",
+            "song_name": "Burn This Shit Down"
         }
     ]
 }
