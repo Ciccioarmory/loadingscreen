@@ -4,6 +4,12 @@
     "music_start_index": 0,
     "music_links": [
         {
+            "img": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/images/artistpics/travisscott.jpg",
+            "url": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/music/Travis%20Scott%20-%20Burn%20This%20Shit%20Down.mp3",
+            "author": "Travis Scott",
+            "song_name": "Burn This Shit Down"
+        },
+        {
             "img": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/images/artistpics/morganwallen.jpg",
             "url": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/music/Morgan%20Wallen%20-%20Last%20Thing%20You%20Need.mp3",
             "author": "Morgan Wallen",
@@ -32,12 +38,6 @@
             "url": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/music/T-Pain%20-%20I'm%20N%20Luv%20(Wit%20A%20Stripper)%20ft.%20Mike%20Jones.mp3",
             "author": "T-Pain ft. Mike Jones",
             "song_name": "I'm N Luv (Wit A Stripper)"
-        },
-        {
-            "img": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/images/artistpics/travisscott.jpg",
-            "url": "https://github.com/Ciccioarmory/loadingscreen/raw/refs/heads/main/music/Travis%20Scott%20-%20Burn%20This%20Shit%20Down.mp3",
-            "author": "Travis Scott",
-            "song_name": "Burn This Shit Down"
         }
     ]
 }
