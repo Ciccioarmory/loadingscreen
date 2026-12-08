@@ -1,8 +1,8 @@
 {
-    "enabled": false,
+    "enabled": true,
     "type": "event",
-    "title": "",
-    "message": "",
-    "badge": "",
-    "expiresAt": 0
+    "title": "❄️ Snowmobiles Are Here for Christmas",
+    "message": "New snowmobile promos are in for the holidays. We'll be hosting events built around them all month, and snow will come and go throughout December so you can get out and ride.",
+    "badge": "All December",
+    "expiresAt": 1798779599
 }
