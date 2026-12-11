@@ -1,8 +1,9 @@
 {
     "enabled": true,
-    "type": "event",
-    "title": "❄️ Snowmobiles Are Here for Christmas",
-    "message": "New snowmobile promos are in for the holidays. We'll be hosting events built around them all month, and snow will come and go throughout December so you can get out and ride.",
-    "badge": "All December",
-    "expiresAt": 1798779599
+    "type": "sale",
+    "title": "🔥 40% Off Christmas Sale live! 🔥",
+    "message": "Huge Christmas sale! Last weekend to buy Christmas preorder packs, BOOSTED PAY WEEKEND! Whitelisted jobs, DRUGS and more!",
+    "badge": "This weekend",
+    "link": "https://viperroleplay.tebex.io/",
+    "expiresAt": 1797321540
 }
